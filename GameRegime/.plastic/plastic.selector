@@ -1,4 +1,0 @@
-repository "GameRegime/GameRegime@5773960278586@cloud"
-  path "/"
-    br "/main"
-    co "/main"
